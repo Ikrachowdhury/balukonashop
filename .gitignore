@@ -1,0 +1,14 @@
+# Ignore backend environment file
+backend/main/.env
+
+# Ignore frontend environment file
+frontend/.env
+
+# Ignore frontend build folder
+frontend/build/
+
+# Ignore env file in react-admin-dashboard-master
+react-admin-dashboard-master/.env
+
+# Ignore dist folder in react-admin-dashboard-master
+react-admin-dashboard-master/dist/
